@@ -1,58 +1,61 @@
 body {
   font-family: Arial, sans-serif;
+  background: #fff;
+  color: #000;
   margin: 0;
   padding: 20px;
-  background: #f8f9fa;
-  color: #333;
 }
 
 .section {
-  margin-bottom: 60px;
+  margin-bottom: 40px;
 }
 
 .section h2 {
-  font-size: 28px;
-  margin-bottom: 5px;
+  margin-bottom: 10px;
+  font-size: 1.3em;
 }
 
-.section p.subtitle {
-  color: #666;
-  margin-bottom: 20px;
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
 }
 
-.image-row {
+.card {
   display: flex;
-  gap: 20px;
-  flex-wrap: wrap;
-}
-
-.image-item {
-  flex: 1;
-  min-width: 250px;
-  text-align: center;
-}
-
-.image-item img {
-  width: 100%;
-  max-width: 400px;
-  height: auto;
-  border-radius: 10px;
-  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
-}
-
-.image-item p {
-  margin-top: 10px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 80px;
+  color: white;
   font-weight: bold;
+  font-size: 24px;
 }
 
-/* Responsive design for mobile */
-@media (max-width: 768px) {
-  .image-row {
-    flex-direction: column;
-    align-items: center;
-  }
+.card .label {
+  display: block;
+  font-size: 22px;
+}
 
-  .image-item img {
-    max-width: 100%;
-  }
+.card .value {
+  font-size: 26px;
+}
+
+.orange {
+  background-color: orange;
+}
+
+.red {
+  background-color: red;
+}
+
+.green {
+  background-color: green;
+}
+
+.meta {
+  font-size: 12px;
+  margin-top: 5px;
+  color: #333;
+  line-height: 1.3;
 }
